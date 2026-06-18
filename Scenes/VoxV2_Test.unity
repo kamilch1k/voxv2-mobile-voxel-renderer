@@ -1,0 +1,304 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &1288887642
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1288887644}
+  - component: {fileID: 1288887643}
+  - component: {fileID: 1288887648}
+  - component: {fileID: 1288887647}
+  - component: {fileID: 1288887646}
+  - component: {fileID: 1288887645}
+  m_Layer: 0
+  m_Name: VoxV2Bootstrap
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1288887643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288887642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36d3060ce8fe11e40bbc5617cdc4b0ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxV2Bootstrap
+  worldConfig: {fileID: 1288887648}
+  generationConfig: {fileID: 1288887647}
+  playerConfig: {fileID: 1288887646}
+  inputConfig: {fileID: 1288887645}
+  enableSettingsPanel: 1
+--- !u!4 &1288887644
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288887642}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1288887645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288887642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01ceacbd1dd2c5f4aae0cc2b456d7d8f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxV2InputConfig
+  mode: 0
+--- !u!114 &1288887646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288887642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecfa40d50801e1048825ffa63a304af8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxV2PlayerConfig
+  mode: 0
+  halfWidth: 0.35
+  height: 1.95
+  walkSpeed: 5
+  jumpVelocity: 7.5
+  gravity: 22
+  sprintMultiplier: 1.6
+  fov: 35
+  offset: {x: 0, y: 140, z: -100}
+  followLerp: 12
+  zoomStep: 1.4
+  zoomSmoothTime: 0.18
+  minZoom: 30
+  maxZoom: 600
+  minPitch: 15
+  maxPitch: 85
+  fpsFov: 70
+  fpsEyeHeight: 1.65
+--- !u!114 &1288887647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288887642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a8d45579f5d315419fcb544172f0dee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxV2GenerationConfig
+  minTerrainHeight: 8
+  maxTerrainHeight: 32
+  continentNoiseScale: 0.005
+  hillNoiseScale: 0.02
+  hillStrength: 8
+  detailNoiseScale: 0.08
+  detailNoiseStrength: 2
+  riverNoiseScale: 0.01
+  riverWidth: 0.03
+  riverDepth: 3
+  treeDensity: 0.013
+  minTreeHeight: 3
+  maxTreeHeight: 6
+  leafRadius: 2
+  oakWeight: 4
+  birchWeight: 3
+  pineWeight: 3
+  tallBlobTreeWeight: 1.5
+  palmTreeWeight: 0.6
+  massivePineTreeWeight: 0.12
+  massivePineTreeMaxCount: 30
+  massivePineTreeHeightMultiplier: 1.7
+  massivePineTreeBaseRadius: 4
+  bushDensity: 0.018
+  surfaceRockDensity: 0.01
+  rockPileDensity: 0.005
+  largeRockBlobDensity: 0.0015
+  fallenTrunkDensity: 0.0008
+  stoneArchDensity: 0.0006
+  redMushroomDensity: 0.0012
+  mushroomRingDensity: 0.0005
+  crystalClusterDensity: 0.0015
+  sulfurPondDensity: 0.0008
+  flowerDensity: 0.03
+  sulfurPondMinDistanceFromCenter: 40
+  crystalClusterMinDistanceFromCenter: 40
+  generateCornerMountains: 1
+  cornerMountainHeight: 24
+  cornerMountainHeightVariation: 5
+  cornerMountainRadius: 0.23
+  cornerMountainFoundationScale: 1.05
+  cornerMountainOffset: 0.1
+  cornerMountainRandomOffset: 0.025
+  cornerMountainPeakWidth: 0.7
+  cornerMountainMinPeakCount: 1
+  cornerMountainMaxPeakCount: 3
+  cornerMountainHoleChance: 0.25
+  cornerMountainHoleRadius: 2
+  cornerMountainSnowDepth: 2
+  cornerMountainGrassCoverage: 0.28
+  antiDiagonalCornerBiasStrength: 1
+--- !u!114 &1288887648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288887642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2abaf78757177f47bb3a1f635785747, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxV2WorldConfig
+  radiusChunks: 10
+  seed: 42
+  worldType: 0
+  waterLevel: 16
+  sandBandWidth: 2
+  playerSpawn: {x: 2, y: 50, z: 2}
+  importedWorld: {fileID: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1288887644}

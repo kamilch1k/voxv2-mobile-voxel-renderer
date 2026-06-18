@@ -1,0 +1,9 @@
+# Unity-side artifacts (none expected since this is just a snapshot mirror,
+# but in case we ever sync a full Unity project here)
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/

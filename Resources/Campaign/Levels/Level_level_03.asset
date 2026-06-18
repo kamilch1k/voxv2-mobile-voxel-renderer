@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41012ea3313a77246b643dd3adacbbe3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxRtsLevel
+  id: level_03
+  displayName: Crystal Crossing
+  briefing: "Heavy resistance \u2014 bring everything you've got."
+  mode: {fileID: 11400000, guid: d38286bdd4e8ddc4281bb54e41aebfb4, type: 2}
+  terrainSeed: 303
+  enemyStrengthMultiplier: 1.2
+  playerStartingResourceMultiplier: 0.9
+  starsForCompletion: 1

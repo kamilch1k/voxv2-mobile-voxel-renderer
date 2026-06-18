@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca40664ad341cb4791de078432c47e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxRtsMode
+  id: duel
+  displayName: 1v1 Duel
+  description: Mirrored map. Two opposing bases. Destroy the enemy base to win.
+  teamCount: 2
+  worldSize: {x: 128, y: 128}
+  teamSpawns:
+  - {x: -50, y: 50, z: -50}
+  - {x: 50, y: 50, z: 50}
+  startingResources: {x: 200, y: 200, z: 0, w: 0}
+  winCondition: 0
+  aiDifficulty: 0.5

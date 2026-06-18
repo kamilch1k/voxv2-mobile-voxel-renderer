@@ -1,0 +1,20 @@
+{
+    "name": "VoxV2.Editor",
+    "rootNamespace": "VoxV2.Editor",
+    "references": [
+        "VoxV2.Runtime",
+        "Unity.InputSystem",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

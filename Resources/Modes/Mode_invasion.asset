@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca40664ad341cb4791de078432c47e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxRtsMode
+  id: invasion
+  displayName: Invasion
+  description: Player at one corner with extra resources. Break the enemy defensive
+    line.
+  teamCount: 2
+  worldSize: {x: 192, y: 384}
+  teamSpawns:
+  - {x: -80, y: 50, z: -180}
+  - {x: 80, y: 50, z: 180}
+  startingResources: {x: 500, y: 500, z: 50, w: 50}
+  winCondition: 2
+  aiDifficulty: 0.65

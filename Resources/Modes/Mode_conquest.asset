@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca40664ad341cb4791de078432c47e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VoxV2.Runtime::VoxV2.VoxRtsMode
+  id: conquest
+  displayName: Conquest (FFA)
+  description: Up to 4 teams. Last base standing wins.
+  teamCount: 4
+  worldSize: {x: 256, y: 256}
+  teamSpawns:
+  - {x: -100, y: 50, z: -100}
+  - {x: 100, y: 50, z: -100}
+  - {x: -100, y: 50, z: 100}
+  - {x: 100, y: 50, z: 100}
+  startingResources: {x: 150, y: 150, z: 0, w: 0}
+  winCondition: 1
+  aiDifficulty: 0.5
